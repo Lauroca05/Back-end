@@ -3,7 +3,7 @@
 include "config/conexao.php";
 
 $nome = $_POST["nome"];
-$categoria = $_POST["categoria"];
+$raça = $_POST["raça"];
 $preco = $_POST["preco"];
 $qtd = $_POST["quantidade"];
 
@@ -28,7 +28,7 @@ if (isset($_FILES['imagem']) && $_FILES['imagem']['error'] === UPLOAD_ERR_OK) {
 
 
 $sql = "INSERT INTO tb_produtos(nome, qtd, categoria, preco, imagem)
-        VALUES ('$nome', '$qtd','$categoria', '$preco', '$nomeimagem')";
+        VALUES ('$nome', '$qtd','$raça', '$preco', '$nomeimagem')";
 
 
 if ($conexao->query($sql)){

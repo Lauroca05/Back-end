@@ -1,7 +1,7 @@
 body {
-    font-family: Arial, sans-serif;
-    background: #10121a;
-    color: white;
+    font-family: "Lora", sans-serif;
+    background: #b7c8c7;
+    color: #3d1e1d;
     margin: 0;
 }
 
@@ -13,15 +13,16 @@ body {
 }
 
 h1, h2 {
-    color: #39ff88;
+    color: #3d1e1d;
 }
 
 .subtitulo, .rodape {
-    color: #aaa;
+    color: #5a4241;
 }
 
 .formulario {
-    background: #1c202c;
+    background: #3d1e1d;
+    color: #f4f1ea;
     padding: 25px;
     border-radius: 10px;
     text-align: left;
@@ -40,21 +41,22 @@ input, select, button {
 }
 
 input, select {
-    background: #10121a;
-    color: white;
-    border: 1px solid #444;
+    background: #e3ebe9;
+    color: #3d1e1d;
+    border: 1px solid #99915c;
 }
 
 button {
     margin-top: 20px;
-    background: #39ff88;
+    background: #f1947e;
+    color: #3d1e1d;
     border: none;
     font-weight: bold;
     cursor: pointer;
 }
 
 button:hover {
-    background: #20d96d;
+    background: #c6b677;
 }
 
 /* Tabela styles */
@@ -66,20 +68,20 @@ table {
 
 th, td {
     padding: 10px 5px;
-    border-bottom: 1px solid #444;
+    border-bottom: 1px solid #99915c;
     text-align: left;
 }
 
 th {
-    color: #39ff88;
+    color: #c6b677;
 }
 
 .botao {
     display: block;
     margin-top: 20px;
     padding: 12px;
-    background: #39ff88;
-    color: #10121a;
+    background: #f1947e;
+    color: #3d1e1d;
     text-decoration: none;
     text-align: center;
     border-radius: 5px;
