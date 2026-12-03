@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicho Bom! Onde o amor tem quatro patas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Bicho Bom</h1>
+        <p class="subtitulo">Sistema de cadastro de pets</p>
+
+        <div class="formulario">
+
+            <h2>Cadastro de Pets</h2>
+
+            <form action="cadastrar.php" method="POST" enctype="multipart/form-data">
+
+                <label for="nome">Nome do pet:</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Ex.: Scooby" required>
+
+                <label for="imagem">Imagem do pet:</label>
+                <input type="file" id="imagem" name="imagem" accept="image/*"
+                 required>
+
+                <label for="raça">Raça / Categoria:</label>
+                <select id="raça" name="raça" required>
+                <option value="">Selecione uma opção</option>
+    
+            <optgroup label="Cães">
+                <option value="SRD / Vira-lata (Cão)">SRD / Vira-lata</option>
+                <option value="Shih Tzu">Shih Tzu</option>
+                <option value="Yorkshire Terrier">Yorkshire Terrier</option>
+                <option value="Poodle">Poodle</option>
+                <option value="Lhasa Apso">Lhasa Apso</option>
+                <option value="Bulldog Francês">Bulldog Francês</option>
+                <option value="Golden Retriever">Golden Retriever</option>
+                <option value="Labrador">Labrador</option>
+                <option value="Pastor Alemão">Pastor Alemão</option>
+                <option value="Pinscher">Pinscher</option>
+                <option value="Spitz Alemão (Lulu da Pomerânia)">Spitz Alemão (Lulu da Pomerânia)</option>
+                <option value="Dachshund (Salsicha)">Dachshund (Salsicha)</option>
+                <option value="Pug">Pug</option>
+                <option value="Maltês">Maltês</option>
+                <option value="Pitbull">Pitbull</option>
+                <option value="Rottweiler">Rottweiler</option>
+                <option value="Border Collie">Border Collie</option>
+                <option value="Outra raça de cão">Outra raça de cão</option>
+            </optgroup>
+
+            <optgroup label="Gatos">
+                <option value="SRD / Vira-lata (Gato)">SRD / Vira-lata</option>
+                <option value="Siamês">Siamês</option>
+                <option value="Persa">Persa</option>
+                <option value="Maine Coon">Maine Coon</option>
+                <option value="Angorá">Angorá</option>
+                <option value="Sphynx">Sphynx</option>
+                <option value="Ragdoll">Ragdoll</option>
+                <option value="Bengal">Bengal</option>
+                <option value="British Shorthair">British Shorthair</option>
+                <option value="Himalaio">Himalaio</option>
+                <option value="Outra raça de gato">Outra raça de gato</option>
+            </optgroup>
+
+    <optgroup label="Outros">
+        <option value="Outra espécie">Outra espécie</option>
+    </optgroup>
+</select>
+                <label for="preco">Preço do serviço (R$):</label>
+                <input type="number" id="preco" name="preco"
+                       min="0.01" step="0.01" placeholder="Ex.: 87,90" required>
+
+                <button type="submit">Cadastrar pet</button>
+
+            </form>
+            <br>
+            <a href="listar.php"><div ><button>Ver pets</button></div></a>
+        </div>
+
+        <p class="rodape">Bicho Bom © 2026 | Onde o amor tem quatro patas</p>
+
+    </div>
+
+</body>
+</html>
+
+
