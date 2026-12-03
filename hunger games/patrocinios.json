@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PAT-001",
+    "cidadão": "Plutarch Heavensbee",
+    "tributo": "Katniss Everdeen (Distrito 12)",
+    "item": "Unguento Medicinal para Queimaduras",
+    "mensagem": "Para manter o espetáculo vivo na arena. A Capital observa.",
+    "data": "Transmissão Oficial — Ano 74"
+  },
+  {
+    "id": "PAT-002",
+    "cidadão": "Seneca Crane",
+    "tributo": "Finnick Odair (Distrito 4)",
+    "item": "Tridente Dourado Balanceado",
+    "mensagem": "Um presente digno do favorito das casas nobres da Capital.",
+    "data": "Transmissão Oficial — Ano 65"
+  },
+  {
+    "id": "PAT-003",
+    "cidadão": "Effie Trinket",
+    "tributo": "Peeta Mellark (Distrito 12)",
+    "item": "Caldo Quente e Pão Fresco",
+    "mensagem": "Boas maneiras e elegância até nos momentos mais sombrios!",
+    "data": "Transmissão Oficial — Ano 74"
+  }
+]

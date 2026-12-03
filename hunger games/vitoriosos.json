@@ -1,0 +1,233 @@
+[
+  {
+    "id": "lucy-gray",
+    "nome": "Lucy Gray Baird",
+    "edicao": "10ª Edição (Ano 10)",
+    "numero_edicao": 10,
+    "distrito": 12,
+    "status": "REGISTRO CLASSIFICADO / DESAPARECIDA",
+    "arma_estrategia": "Carisma, música e veneno de rato na arena",
+    "feito": "Primeira vitoriosa registrada do Distrito 12 após a introdução dos mentores e apostas da Capital. Arquivo restrito por ordem presidencial.",
+    "massacre_75": false
+  },
+  {
+    "id": "mags-flanagan",
+    "nome": "Mags Flanagan",
+    "edicao": "11ª Edição (Ano 11)",
+    "numero_edicao": 11,
+    "distrito": 4,
+    "status": "FALECIDA (75ª Edição)",
+    "arma_estrategia": "Anzóis improvisados e sobrevivência aquática",
+    "feito": "Venceu os primeiros Jogos com uma arena especialmente projetada. Voluntariou-se no lugar de Annie Cresta para o 3º Massacre Quaternário aos 80 anos.",
+    "massacre_75": true
+  },
+  {
+    "id": "chaff",
+    "nome": "Chaff",
+    "edicao": "45ª Edição (Ano 45)",
+    "numero_edicao": 45,
+    "distrito": 11,
+    "status": "FALECIDO (75ª Edição)",
+    "arma_estrategia": "Combate corpo a corpo e resistência física",
+    "feito": "Perdeu um braço durante sua vitória e recusou uma prótese da Capital. Amigo próximo de Haymitch Abernathy.",
+    "massacre_75": true
+  },
+  {
+    "id": "haymitch-abernathy",
+    "nome": "Haymitch Abernathy",
+    "edicao": "50ª Edição — 2º Massacre Quaternário",
+    "numero_edicao": 50,
+    "distrito": 12,
+    "status": "ATIVO / MENTOR",
+    "arma_estrategia": "Faca e exploração do campo de força da arena",
+    "feito": "Sobreviveu ao dobro de tributos (48 jovens) ao descobrir que o campo de força do abismo rebatia objetos arremessados, usando-o para desviar o machado de Silka.",
+    "massacre_75": false
+  },
+  {
+    "id": "enobaria",
+    "nome": "Enobaria",
+    "edicao": "62ª Edição (Ano 62)",
+    "numero_edicao": 62,
+    "distrito": 2,
+    "status": "ATIVA",
+    "arma_estrategia": "Combate corpo a corpo brutal",
+    "feito": "Ficou célebre na Capital por rasgar a garganta de outro tributo com os dentes. Após vencer, mandou limar os dentes em pontas afiadas revestidas de ouro.",
+    "massacre_75": true
+  },
+  {
+    "id": "gloss",
+    "nome": "Gloss",
+    "edicao": "63ª Edição (Ano 63)",
+    "numero_edicao": 63,
+    "distrito": 1,
+    "status": "FALECIDO (75ª Edição)",
+    "arma_estrategia": "Lâminas curtas e treinamento carreirista",
+    "feito": "Vitorioso carreirista do Distrito 1, irmão mais velho de Cashmere. Formou uma dupla letal com a irmã antes de ser convocado novamente.",
+    "massacre_75": true
+  },
+  {
+    "id": "cashmere",
+    "nome": "Cashmere",
+    "edicao": "64ª Edição (Ano 64)",
+    "numero_edicao": 64,
+    "distrito": 1,
+    "status": "FALECIDA (75ª Edição)",
+    "arma_estrategia": "Facas de arremesso e agilidade",
+    "feito": "Venceu exatamente um ano após seu irmão Gloss, tornando-se uma das favoritas dos patrocinadores da alta sociedade da Capital.",
+    "massacre_75": true
+  },
+  {
+    "id": "finnick-odair",
+    "nome": "Finnick Odair",
+    "edicao": "65ª Edição (Ano 65)",
+    "numero_edicao": 65,
+    "distrito": 4,
+    "status": "ATIVO / CELEBRIDADE DA CAPITAL",
+    "arma_estrategia": "Tridente e redes de pesca",
+    "feito": "Um dos vitoriosos mais jovens da história, vencendo aos 14 anos após receber o presente de patrocínio mais caro já registrado: um tridente dourado.",
+    "massacre_75": true
+  },
+  {
+    "id": "annie-cresta",
+    "nome": "Annie Cresta",
+    "edicao": "70ª Edição (Ano 70)",
+    "numero_edicao": 70,
+    "distrito": 4,
+    "status": "ATIVA",
+    "arma_estrategia": "Natação de resistência",
+    "feito": "Após presenciar a decapitação de seu parceiro de distrito, escondeu-se até que um terremoto rompeu uma barragem e inundou toda a arena, vencendo por ser a melhor nadadora.",
+    "massacre_75": false
+  },
+  {
+    "id": "johanna-mason",
+    "nome": "Johanna Mason",
+    "edicao": "71ª Edição (Ano 71)",
+    "numero_edicao": 71,
+    "distrito": 7,
+    "status": "ATIVA",
+    "arma_estrategia": "Machado e dissimulação psicológica",
+    "feito": "Fingiu ser covarde e inofensiva durante quase todos os Jogos até restarem poucos tributos, revelando então uma habilidade letal com o machado.",
+    "massacre_75": true
+  },
+  {
+    "id": "katniss-everdeen",
+    "nome": "Katniss Everdeen",
+    "edicao": "74ª Edição (Ano 74)",
+    "numero_edicao": 74,
+    "distrito": 12,
+    "status": "COVITORIOSA / SOB VIGILÂNCIA",
+    "arma_estrategia": "Arco e flecha",
+    "feito": "Voluntariou-se no lugar da irmã Primrose e desafiou a regra de vitorioso único ao lado de Peeta Mellark com as amoras-cadeado.",
+    "massacre_75": true
+  },
+  {
+    "id": "peeta-mellark",
+    "nome": "Peeta Mellark",
+    "edicao": "74ª Edição (Ano 74)",
+    "numero_edicao": 74,
+    "distrito": 12,
+    "status": "COVITORIOSO / SOB VIGILÂNCIA",
+    "arma_estrategia": "Camuflagem, força física e oratória",
+    "feito": "Conquistou a Capital com sua declaração pública de amor e sobreviveu ao lado de Katniss Everdeen na primeira vitória dupla da história de Panem.",
+    "massacre_75": true
+  },
+  {
+    "id": "beetee-latier",
+    "nome": "Beetee Latier",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 3,
+    "status": "ATIVO",
+    "arma_estrategia": "Engenharia elétrica e armadilhas",
+    "feito": "Construiu uma armadilha eletrocutante com fios na arena que eliminou seis tributos simultaneamente.",
+    "massacre_75": true
+  },
+  {
+    "id": "wiress",
+    "nome": "Wiress",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 3,
+    "status": "FALECIDA (75ª Edição)",
+    "arma_estrategia": "Intuição analítica e observação de padrões",
+    "feito": "Decifrou sozinha a estrutura de relógio da arena do 3º Massacre Quaternário antes de ser eliminada por Gloss.",
+    "massacre_75": true
+  },
+  {
+    "id": "brutus",
+    "nome": "Brutus",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 2,
+    "status": "FALECIDO (75ª Edição)",
+    "arma_estrategia": "Lança e combate pesado",
+    "feito": "Vitorioso carreirista que se voluntariou entusiasticamente para retornar à arena no 3º Massacre Quaternário.",
+    "massacre_75": true
+  },
+  {
+    "id": "lyme",
+    "nome": "Lyme",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 2,
+    "status": "ATIVA",
+    "arma_estrategia": "Liderança tática e combate",
+    "feito": "Antiga vitoriosa carreirista do Distrito 2, conhecida por seu porte imponente e comando militar.",
+    "massacre_75": false
+  },
+  {
+    "id": "blight",
+    "nome": "Blight",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 7,
+    "status": "FALECIDO (75ª Edição)",
+    "arma_estrategia": "Manejo florestal",
+    "feito": "Parceiro de distrito de Johanna Mason no 3º Massacre; morreu ao colidir com o campo de força durante a chuva de sangue.",
+    "massacre_75": true
+  },
+  {
+    "id": "cecelia",
+    "nome": "Cecelia",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 8,
+    "status": "FALECIDA (75ª Edição)",
+    "arma_estrategia": "Resiliência tática",
+    "feito": "Arrancada de seus três filhos na colheita do 3º Massacre Quaternário; caiu no banho de sangue inicial da Cornucópia.",
+    "massacre_75": true
+  },
+  {
+    "id": "woof",
+    "nome": "Woof",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 8,
+    "status": "FALECIDO (75ª Edição)",
+    "arma_estrategia": "Sobrevivência",
+    "feito": "Um dos vitoriosos mais idosos convocados para o 3º Massacre Quaternário, já com audição severamente comprometida.",
+    "massacre_75": true
+  },
+  {
+    "id": "seeder",
+    "nome": "Seeder",
+    "edicao": "Edição Não Arquivada",
+    "numero_edicao": 99,
+    "distrito": 11,
+    "status": "FALECIDA (75ª Edição)",
+    "arma_estrategia": "Conhecimento botânico e agrícola",
+    "feito": "Vitoriosa respeitada do Distrito 11 que transmitiu mensagens sutis de apoio de seu distrito a Katniss durante a Turnê da Vitória.",
+    "massacre_75": true
+  },
+  {
+    "id": "morfinistas-d6",
+    "nome": "Vitoriosos do Distrito 6 (Registros Confidenciais)",
+    "edicao": "Edições Não Arquivadas",
+    "numero_edicao": 99,
+    "distrito": 6,
+    "status": "FALECIDOS (75ª Edição)",
+    "arma_estrategia": "Furtividade e camuflagem",
+    "feito": "Dois vitoriosos do Distrito 6 conhecidos na Capital pelo vício em morfinha. A tributo feminina sacrificou-se para salvar Peeta Mellark dos mutantes na arena.",
+    "massacre_75": true
+  }
+]
